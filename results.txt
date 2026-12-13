@@ -1,0 +1,24 @@
+begin
+bytes 2496
+IS_VENDOR = 1 | color_primaries = 2 | display_height = 256 | display_width = 512 | frame_rate = 60.000000 | height = 256 | matrix_coefficients = 9 | pixel_format = 2 | pixel_format_string = NV12_10bit | range_flag = 0 | stride = 1024 | transfer_characteristics = 2 | video_crop_bottom = 255 | video_crop_left = 0 | video_crop_right = 511 | video_crop_top = 0 | video_graphic_pixel_format = 35 | video_picture_height = 256 | video_picture_width = 512 | video_slice_height = 256 | width = 1024 | 
+native [address omitted]
+512x256 fmt 35 stride 1024 usage 8029
+P010 enums 35 36
+gpu Maleoon 910
+format 0 ext 1000156013 features 861001 model 4 range 1 offsets 0 0 size 397312 bits 2
+sample 0: 0.67644 0.50244 0.32454 1.00000
+sample 1: 0.67644 0.50244 0.32454 1.00000
+sample 2: 0.32454 0.49853 0.67644 1.00000
+sample 3: 0.32454 0.49853 0.67644 1.00000
+begin
+bytes 2496
+IS_VENDOR = 1 | color_primaries = 2 | display_height = 256 | display_width = 512 | frame_rate = 60.000000 | height = 256 | matrix_coefficients = 9 | pixel_format = 2 | pixel_format_string = NV12_10bit | range_flag = 0 | stride = 1024 | transfer_characteristics = 2 | video_crop_bottom = 255 | video_crop_left = 0 | video_crop_right = 511 | video_crop_top = 0 | video_graphic_pixel_format = 35 | video_picture_height = 256 | video_picture_width = 512 | video_slice_height = 256 | width = 1024 | 
+native [address omitted]
+512x256 fmt 35 stride 1024 usage 8029
+P010 enums 35 36
+gpu Maleoon 910
+format 0 ext 1000156013 features 861001 model 4 range 1 offsets 0 0 size 397312 bits 2
+sample 0: 0.67644 0.50244 0.32454 1.00000
+sample 1: 0.67644 0.50244 0.32454 1.00000
+sample 2: 0.32454 0.49853 0.67644 1.00000
+sample 3: 0.32454 0.49853 0.67644 1.00000
